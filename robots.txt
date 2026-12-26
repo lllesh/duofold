@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duo-fold-gallery.framer.website/sitemap.xml
